@@ -1,0 +1,26 @@
+=== DATA CLEANING & SCHEMA VALIDATION REPORT ===
+Run Timestamp       : 2026-11-29 09:43:37
+Source File         : ../Task-1-Web-Scraper/books_data.csv
+Output File         : cleaned_books_data.csv
+
+--- ROW & DUPLICATE METRICS ---
+Initial Row Count   : 100
+Duplicates Removed  : 0
+Final Clean Rows    : 100
+
+--- NULL VALUE SUMMARY ---
+Initial Nulls       : {'title': 0, 'price': 0, 'availability': 0}
+Post-Clean Nulls    : {'title': 0, 'price_gbp': 0, 'availability': 0, 'in_stock': 0, 'cleaned_at': 0}
+
+--- ENFORCED SCHEMA & TYPES ---
+title                   string
+price_gbp              float64
+availability            string
+in_stock                  bool
+cleaned_at      datetime64[us]
+
+--- PRICE SUMMARY (GBP) ---
+Min Price           : £10.16
+Max Price           : £58.11
+Mean Price          : £34.56
+================================================

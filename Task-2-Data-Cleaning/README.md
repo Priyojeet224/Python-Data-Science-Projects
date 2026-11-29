@@ -1,0 +1,2 @@
+# Task 2: Automated Data Cleaning & Schema Transformation
+Cleans the scraped book dataset from Task 1 using Pandas (`clean_data.py`), exports `cleaned_books_data.csv`, and generates `validation_log.txt`.
