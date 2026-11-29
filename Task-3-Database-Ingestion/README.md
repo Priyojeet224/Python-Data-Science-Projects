@@ -1,0 +1,2 @@
+# Task 3: Relational Database Auto-Ingestion & Upsert Engine
+Loads the cleaned dataset from Task 2 into a SQLite database (`books_catalog.db`) using SQLAlchemy with primary key constraints, transaction safety, and idempotent upserts (`db_loader.py`), verified via SQL queries (`verify_db.py`).
