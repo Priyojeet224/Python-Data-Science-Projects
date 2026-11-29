@@ -1,0 +1,2 @@
+# Task 4: Scheduled End-to-End ETL Pipeline with Alerting
+Orchestrates Extraction (Task 1), Transformation (Task 2), and Database Loading (Task 3) on an automated timer via `schedule` (`etl_pipeline.py`), persisting execution traces in `etl_pipeline.log` and dispatching summary/error alerts (`alerts_history.log`).

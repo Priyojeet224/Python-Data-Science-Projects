@@ -1,5 +1,5 @@
 === DATA CLEANING & SCHEMA VALIDATION REPORT ===
-Run Timestamp       : 2026-11-29 09:43:37
+Run Timestamp       : 2026-11-29 10:09:51
 Source File         : ../Task-1-Web-Scraper/books_data.csv
 Output File         : cleaned_books_data.csv
 

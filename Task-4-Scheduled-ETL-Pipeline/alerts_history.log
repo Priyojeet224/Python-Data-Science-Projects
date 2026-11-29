@@ -1,0 +1,7 @@
+[2026-11-29 10:09:52] SUBJECT: ETL Pipeline Summary: SUCCESS
+ETL Pipeline Status : SUCCESS
+Completed At        : 2026-11-29 10:09:52
+Duration            : 15.59 seconds
+Total DB Records    : 100
+Average Book Price  : £34.56
+------------------------------------------------------------

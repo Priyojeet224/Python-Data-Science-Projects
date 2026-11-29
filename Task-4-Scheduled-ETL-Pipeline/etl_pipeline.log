@@ -1,0 +1,18 @@
+2026-11-29 10:09:37,395 | INFO | === STARTING END-TO-END ETL PIPELINE RUN ===
+2026-11-29 10:09:37,396 | INFO | [EXTRACT] Running scraper.py in C:\Users\priyo\Python-Data-Science-Projects\Task-1-Web-Scraper...
+2026-11-29 10:09:51,235 | INFO | [EXTRACT] Completed successfully.
+2026-11-29 10:09:51,236 | INFO | [TRANSFORM] Running clean_data.py in C:\Users\priyo\Python-Data-Science-Projects\Task-2-Data-Cleaning...
+2026-11-29 10:09:51,972 | INFO | [TRANSFORM] Completed successfully.
+2026-11-29 10:09:51,972 | INFO | [LOAD] Running db_loader.py in C:\Users\priyo\Python-Data-Science-Projects\Task-3-Database-Ingestion...
+2026-11-29 10:09:52,959 | INFO | [LOAD] Completed successfully.
+2026-11-29 10:09:52,983 | INFO | Pipeline finished:
+ETL Pipeline Status : SUCCESS
+Completed At        : 2026-11-29 10:09:52
+Duration            : 15.59 seconds
+Total DB Records    : 100
+Average Book Price  : £34.56
+2026-11-29 10:09:52,992 | INFO | SMTP credentials not set in env vars; alert logged to alerts_history.log.
+2026-11-29 10:09:52,992 | INFO | Scheduler active (running every 1 minute). Press Ctrl+C to stop.
+2026-11-29 10:10:53,050 | INFO | === STARTING END-TO-END ETL PIPELINE RUN ===
+2026-11-29 10:10:53,052 | INFO | [EXTRACT] Running scraper.py in C:\Users\priyo\Python-Data-Science-Projects\Task-1-Web-Scraper...
+2026-11-29 10:11:05,833 | INFO | Scheduler stopped cleanly by user.
